@@ -1,0 +1,260 @@
+/* =========================================
+   GENERAL STYLING
+========================================= */
+
+body{
+    background: linear-gradient(135deg,#e8f0ff,#f8fbff);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color:#333;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar{
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+
+.navbar-brand{
+    font-size:1.4rem;
+    font-weight:bold;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.display-5{
+    color:#0d6efd;
+}
+
+.lead{
+    color:#555;
+}
+
+/* =========================================
+   CARD
+========================================= */
+
+.card{
+    border-radius:18px;
+    overflow:hidden;
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+.card-header{
+    font-size:1.2rem;
+    font-weight:600;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.form-label{
+    font-weight:600;
+}
+
+.form-control,
+.form-select{
+
+    border-radius:10px;
+
+    height:48px;
+
+    transition:0.25s;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 8px rgba(13,110,253,.3);
+
+}
+
+.form-text{
+
+    font-size:0.85rem;
+
+    color:#777;
+
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn{
+
+    border-radius:10px;
+
+    padding:12px 25px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.btn-outline-secondary:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* =========================================
+   PROGRESS BAR
+========================================= */
+
+.progress{
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    background:#dee2e6;
+
+}
+
+.progress-bar{
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    transition:width 1s ease-in-out;
+
+}
+
+/* =========================================
+   LIST GROUP
+========================================= */
+
+.list-group-item{
+
+    border:none;
+
+    border-bottom:1px solid #eee;
+
+    padding:12px;
+
+}
+
+/* =========================================
+   RESULT ICONS
+========================================= */
+
+.text-success{
+
+    font-weight:bold;
+
+}
+
+.text-danger{
+
+    font-weight:bold;
+
+}
+
+/* =========================================
+   ALERT
+========================================= */
+
+.alert{
+
+    border-radius:12px;
+
+    font-size:16px;
+
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer{
+
+    font-size:15px;
+
+    color:#777;
+
+}
+
+footer hr{
+
+    margin-bottom:20px;
+
+}
+
+/* =========================================
+   ANIMATION
+========================================= */
+
+.card{
+
+    animation:fadeIn .6s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media(max-width:768px){
+
+    .display-5{
+
+        font-size:2rem;
+
+    }
+
+    .card-body{
+
+        padding:20px;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        margin-bottom:10px;
+
+    }
+
+}
